@@ -1,0 +1,20 @@
+flavors:
+  python_function:
+    data: model.ubj
+    env:
+      conda: conda.yaml
+      virtualenv: python_env.yaml
+    loader_module: mlflow.xgboost
+    python_version: 3.11.9
+  xgboost:
+    code: null
+    data: model.ubj
+    model_class: xgboost.sklearn.XGBRegressor
+    model_format: ubj
+    xgb_version: 3.2.0
+mlflow_version: 3.19.0
+model_id: null
+model_size_bytes: 4760352
+model_uuid: 3a16d914c97e43a299a5990385ad65e8
+prompts: null
+utc_time_created: '2026-12-22 11:42:09.240453'

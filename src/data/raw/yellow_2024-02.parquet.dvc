@@ -1,0 +1,5 @@
+outs:
+- md5: 997cd7f3d14c625a28609d9c443da0f8
+  size: 50349284
+  hash: md5
+  path: yellow_2024-02.parquet

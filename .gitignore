@@ -1,0 +1,7 @@
+.venv/
+mlruns/
+mlflow.db
+reference.parquet
+__pycache__/
+*.tfstate*
+.terraform/
