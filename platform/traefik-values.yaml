@@ -1,0 +1,13 @@
+service:
+  annotations:
+    service.beta.kubernetes.io/port_80_health-probe_protocol: tcp
+    service.beta.kubernetes.io/port_443_health-probe_protocol: tcp
+
+ingressClass:
+  enabled: true
+  isDefaultClass: true
+
+resources:
+  requests:
+    cpu: 100m
+    memory: 128Mi
